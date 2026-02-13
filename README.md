@@ -1,5 +1,3 @@
-<img width="1470" height="836" alt="image" src="https://github.com/user-attachments/assets/ab3e4969-099a-4e44-92a1-42cc44f224c3" /># React Component Library – Test Assessment
-
 Small UI component library built with **React + TypeScript + Storybook**.
 
 ## 🚀 Setup Instructions
