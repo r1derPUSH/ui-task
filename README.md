@@ -5,8 +5,8 @@ Small UI component library built with **React + TypeScript + Storybook**.
 ### 1. Clone repository
 
 ```bash
-git clone <your-repo-url>
-cd <project-folder>
+git clone git@github.com:r1derPUSH/ui-task.git
+cd ui-task
 ```
 
 ### 2. Install dependencies
