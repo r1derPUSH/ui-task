@@ -1,0 +1,62 @@
+.input-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+  max-width: 320px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px 40px 10px 14px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1px solid #d0d5dd;
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.input-field::placeholder {
+  color: #98a2b3;
+}
+
+.input-field:hover {
+  border-color: #7f56d9;
+}
+
+.input-field:focus {
+  border-color: #7f56d9;
+  box-shadow: 0 0 0 3px rgba(127, 86, 217, 0.2);
+}
+
+.input-wrapper.disabled .input-field {
+  background-color: #f2f4f7;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.input-actions {
+  position: absolute;
+  right: 8px;
+  display: flex;
+  gap: 6px;
+}
+
+.input-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 4px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.input-button:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.input-button.clear:hover {
+  background-color: rgba(255, 0, 0, 0.1);
+}
