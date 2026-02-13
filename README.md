@@ -34,7 +34,7 @@ http://localhost:6006
 
 - A reusable controlled input component with support for multiple types.
 
-## Features
+### Features
 
 - Supports text, password, and number
 
@@ -61,11 +61,11 @@ http://localhost:6006
 
 
 
-### Toast Component
+## Toast Component
 
 - Notification component that appears at the bottom-right of the screen.
 
-## Features
+### Features
 
 - Variants: info, success, error
 
@@ -87,11 +87,11 @@ http://localhost:6006
 
 <img width="1470" height="829" alt="image" src="https://github.com/user-attachments/assets/adbeef6e-e21e-48f3-9dc6-605aa102fca5" />
 
-### Sidebar Menu Component
+## Sidebar Menu Component
 
 - Sliding sidebar menu with nested structure support.
 
-## Features
+### Features
 
 - Slides in from the right
 
